@@ -1,0 +1,4 @@
+# Every run of the exam, one line each, written before its first question. Lines are only ever added.
+# run WHEN SIZE MATCHES RUNNER RULESET:RULES:OPPONENTS:TEXTS:BATTERY@COMMIT ENTRY=HASH...     SIZE+look or SIZE+full: they take the solo tests too
+# void WHEN RUN ENTRY ADDRESS     the maker has said at that address, during the run, that the model behind the name was withdrawn or changed. RUN is the start of the SHA-256 of the run's line
+# repair WHEN RUN WHAT OLD NEW goes_on|closed WHY     the run goes on with another program or another adapter, or cannot go on because its matches come out otherwise now
