@@ -29,7 +29,7 @@ A line that begins with `void` takes an entry out because its maker withdrew or 
 
 - **Nobody can choose the maps.** They come from a public random number (drand, quicknet) that is drawn ten minutes after the line was written.
 - **A run cannot disappear.** It is over 14 days after its line, and what was not played by then counts as lost.
-- **One good run is not enough.** All runs of the same settings in one month count together as one score.
+- **One good run is not enough.** All runs by the same person with the same settings in one month count together as one score.
 - **Lines are only ever added.** The history of this repository shows it.
 
 ## What is not here yet
