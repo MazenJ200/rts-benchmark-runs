@@ -2,3 +2,4 @@
 # run WHEN SIZE MATCHES RUNNER RULESET:RULES:OPPONENTS:TEXTS:BATTERY@COMMIT ENTRY=HASH...     SIZE+look or SIZE+full: they take the solo tests too
 # void WHEN RUN ENTRY ADDRESS     the maker has said at that address, during the run, that the model behind the name was withdrawn or changed. RUN is the start of the SHA-256 of the run's line
 # repair WHEN RUN WHAT OLD NEW goes_on|closed WHY     the run goes on with another program or another adapter, or cannot go on because its matches come out otherwise now
+run 2026-12-28T16:11:24Z standard+look 32 MazenJ200 next:R1:A1:H3:B4@53e8c869607a441469d243eefcc281c556949232 haiku-5.5=7554cbabaaadd8e4
